@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0e2737;
+    color: #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Container الرئيسي للقسم كامل */
+.faq-section {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* العنوان العلوي */
+.faq-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.question-tag {
+    color: #ff5b63;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.faq-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.divider {
+    width: 60px;
+    height: 3px;
+    background-color: #ff5b63;
+    margin: 0 auto;
+}
+
+/* قائمة الأسئلة (Accordion) */
+#accordionExample {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+    margin-bottom: 30px; /* التحكم بالمسافة بين الأسئلة والبانر بشكل مباشر */
+}
+
+#accordionExample .accordion-item {
+    background-color: #13151f !important;
+    border: 1px solid #1e2230 !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+}
+
+#accordionExample .accordion-button {
+    background-color: #13151f !important;
+    color: #ffffff !important;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 20px 24px;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+#accordionExample .accordion-button:not(.collapsed) {
+    color: #ff4a73 !important;
+}
+
+/* أيقونة + و - */
+#accordionExample .accordion-button::after {
+    content: '+' !important;
+    background-image: none !important;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff4a73;
+    transform: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: auto;
+}
+
+#accordionExample .accordion-button:not(.collapsed)::after {
+    content: '-' !important;
+    color: #ff4a73;
+}
+
+#accordionExample .accordion-body {
+    background-color: #13151f !important;
+    color: #9ba1b7;
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 24px 20px 24px;
+    border: none !important;
+}
+
+/* CTA Banner Styling */
+.faq-cta-banner {
+    width: 100%;
+    background: linear-gradient(rgba(19, 21, 31, 0.85), rgba(19, 21, 31, 0.85)), 
+                url('camera-bg.jpg') center/cover no-repeat;
+    border: 1px solid #1e2230;
+    border-radius: 12px;
+    padding: 35px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.cta-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cta-tag {
+    color: #ff5b63;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.cta-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+}
+
+.cta-desc {
+    color: #9ba1b7;
+    font-size: 14px;
+    margin: 0;
+}
+
+.cta-btn {
+    background-color: #ff5b63;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: #e04850;
+    color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .faq-cta-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .cta-btn {
+        width: 100%;
+    }
+}
+
+
+/* الموبايل */
+@media (max-width: 768px) {
+    .cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
